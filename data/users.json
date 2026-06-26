@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Arun",
+    "email": "arun@gmail.com",
+    "age": 22,
+    "address": {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "pincode": 201301
+    },
+    "company": {
+      "name": "Tech Solutions",
+      "position": "Frontend Developer"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Rahul",
+    "email": "rahul@gmail.com",
+    "age": 25,
+    "address": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "pincode": 110001
+    },
+    "company": {
+      "name": "ABC Corp",
+      "position": "Backend Developer"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "email": "priya@gmail.com",
+    "age": 24,
+    "address": {
+      "city": "Gurugram",
+      "state": "Haryana",
+      "pincode": 122001
+    },
+    "company": {
+      "name": "XYZ Pvt Ltd",
+      "position": "Full Stack Developer"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Amit",
+    "email": "amit@gmail.com",
+    "age": 28,
+    "address": {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226001
+    },
+    "company": {
+      "name": "Infosys",
+      "position": "Software Engineer"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Neha",
+    "email": "neha@gmail.com",
+    "age": 23,
+    "address": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302001
+    },
+    "company": {
+      "name": "TCS",
+      "position": "UI Developer"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Vikas",
+    "email": "vikas@gmail.com",
+    "age": 27,
+    "address": {
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "pincode": 160017
+    },
+    "company": {
+      "name": "Wipro",
+      "position": "DevOps Engineer"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Pooja",
+    "email": "pooja@gmail.com",
+    "age": 26,
+    "address": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400001
+    },
+    "company": {
+      "name": "Capgemini",
+      "position": "QA Engineer"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Rohit",
+    "email": "rohit@gmail.com",
+    "age": 29,
+    "address": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411001
+    },
+    "company": {
+      "name": "Accenture",
+      "position": "Team Lead"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Sneha",
+    "email": "sneha@gmail.com",
+    "age": 21,
+    "address": {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "pincode": 462001
+    },
+    "company": {
+      "name": "HCL",
+      "position": "Frontend Intern"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Karan",
+    "email": "karan@gmail.com",
+    "age": 30,
+    "address": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500001
+    },
+    "company": {
+      "name": "Cognizant",
+      "position": "Project Manager"
+    }
+  }
+]
